@@ -1,0 +1,7 @@
+yfinance
+requests
+pandas
+sentence-transformers
+faiss-cpu
+ollama
+python-dotenv

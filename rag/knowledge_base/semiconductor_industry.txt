@@ -1,0 +1,11 @@
+Semiconductor Industry Overview
+
+The semiconductor industry produces chips that power computers, smartphones, servers, and artificial intelligence systems.
+
+Semiconductors are a cyclical industry influenced by global demand for electronics, data centers, and computing infrastructure.
+
+Companies such as NVIDIA, AMD, Intel, and TSMC play major roles in the design and manufacturing of advanced chips.
+
+Demand for GPUs and AI accelerators has increased significantly due to the growth of artificial intelligence and machine learning workloads.
+
+Supply chain complexity and capital-intensive manufacturing make the semiconductor industry highly competitive.

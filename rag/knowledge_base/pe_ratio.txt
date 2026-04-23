@@ -1,0 +1,11 @@
+Price to Earnings Ratio (P/E)
+
+The price-to-earnings ratio is a common valuation metric used to evaluate how expensive or cheap a stock is relative to its earnings.
+
+It is calculated as the stock price divided by earnings per share.
+
+A high P/E ratio may indicate that investors expect strong future growth, while a low P/E ratio may suggest slower growth or undervaluation.
+
+Growth companies in technology sectors often trade at higher P/E ratios because investors anticipate expanding revenues and profits.
+
+Investors frequently compare P/E ratios across companies within the same industry to evaluate relative valuation.
